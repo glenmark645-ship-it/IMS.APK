@@ -1,0 +1,6 @@
+{
+  "name": "Inventory Pro",
+  "description": "Offline-first Material Inventory Pro with QR/barcode camera scanning, QR code PNG generation, direct A4 PDF reports, 11 role-based accounts (Admin + 10 Staff), photo uploads, and Bluetooth wireless sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
